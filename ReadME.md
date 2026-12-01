@@ -1,3 +1,4 @@
+
 # UPS Java Full Stack Training
 
 <div align="center">
@@ -24,6 +25,12 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
 
 ---
@@ -59,6 +66,12 @@
 | **Day 25** | Spring Boot DTO Mapping using MapStruct, Entity-DTO Conversion, Mapper Interface, Repository, Service and Controller Layers, JPA, and MySQL Integration | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-25/) |
 | **Day 26** | Spring Boot User Registration API, Layered Architecture, Entity, DTO, Repository, Service and Controller Layers, MySQL Integration, and Registration API Testing | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-26/) |
 | **Day 27** | Student and Teacher Login, HTTP Session Management, Role-Based Access Control, Profile Access, Logout, and Teacher Student-Management Task | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-27/) |
+| **Day 28** | Spring Boot One-to-Many and Many-to-One JPA Relationships, Teacher-Student Management, Bean Validation, Custom Validation Messages, Swagger UI, and REST API Testing | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-28/) |
+| **Day 29** | Jakarta Bean Validation, @Valid, Global Exception Handling, Structured Error Responses, Spring Data JPA Query Methods, Derived Queries, JPQL, Native SQL, Modifying Queries, Transactions, and Pagination | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-29/) |
+| **Day 30** | Spring Boot REST API Development, MySQL Integration, Spring Data JPA, Hibernate, Category-Product Entity Relationships, CRUD Operations, Service and Repository Layers, Exception Handling, CORS, Data Seeding, and Authentication Fundamentals | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-30/) |
+| **Day 31** | Spring Security 6, User Registration and Login, DTO Records, Jakarta Bean Validation, BCrypt Password Hashing, JWT Generation and Validation, Custom UserDetailsService, JWT Authentication Filter, Stateless Authentication, and Protected REST APIs | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-31/) |
+| **Day 32** | Introduction to Cloud Computing, Ubuntu Installation, Linux Fundamentals, Terminal Commands, File and Directory Management, User Administration, Docker Containerization, Multi-Stage Dockerfiles, Docker Compose, and Production Configuration | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-0969DA?style=flat-square&logo=github)](Day-32/) |
+| **Day 33** | Linux Administration, User and Group Management, File Permissions, chmod, chown, chgrp, umask, SUID, SGID, Sticky Bit, ACL, Process Management, System Administration, Service Management, and Networking Commands | ![Done](https://img.shields.io/badge/Done-success?style=flat-square) | [![View Notes](https://img.shields.io/badge/View_Notes-0969DA?style=flat-square&logo=github)](Day-33/) |
 
 ---
 
@@ -106,6 +119,22 @@
 - Implement role-based access for students and teachers.
 - Practise profile access, logout, and protected API operations.
 - Develop teacher-side student management functionality.
+- Understand one-to-many and many-to-one entity relationships.
+- Practise Bean Validation and centralized exception handling.
+- Work with JPQL, native SQL queries, transactions, and pagination.
+- Develop REST APIs using Spring Boot and Spring Data JPA.
+- Integrate Spring Boot applications with MySQL.
+- Implement secure authentication using Spring Security.
+- Apply BCrypt password hashing and JWT-based authentication.
+- Develop custom authentication filters and secure protected endpoints.
+- Understand cloud computing concepts and service models.
+- Install and work with Ubuntu Linux.
+- Practise Linux user, group, file, and directory management.
+- Manage Linux permissions, ownership, and Access Control Lists.
+- Monitor processes, system resources, services, and network connectivity.
+- Understand Docker containerization and multi-stage builds.
+- Explore Docker Compose for multi-container applications.
+- Understand production configuration and cloud deployment workflows.
 
 ---
 
